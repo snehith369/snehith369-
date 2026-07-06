@@ -1,8 +1,7 @@
 # Hi, I'm Snehith Bejawada 👋
-
 **Software Engineer** — Backend Systems · Cloud Infrastructure · Applied AI
 
-I build secure, high-throughput backend systems and the cloud infrastructure that keeps them running. Currently at Bank Of Oklahoma in Tulsa, OK, working on enterprise-scale financial platforms where correctness, security, and observability are non-negotiable.
+I build secure, high-throughput backend systems and the cloud infrastructure that keeps them running. Currently at Bank of Oklahoma, working on enterprise-scale financial platforms where correctness, security, and observability are non-negotiable.
 
 ---
 
@@ -45,12 +44,19 @@ I build secure, high-throughput backend systems and the cloud infrastructure tha
 ### 📈 Production impact at Bank of Oklahoma
 
 ```
-40% faster deployments    → CI/CD pipeline overhaul (GitHub Actions, Jenkins, JFrog)
-30% lower database load   → Redis distributed caching with TTL & invalidation
-25% faster query times    → Cursor & offset pagination for data-intensive APIs
-20% higher throughput     → Event-driven architecture with Apache Kafka
-20% faster issue detection → OpenTelemetry + Prometheus + Grafana observability stack
+40% faster deployments      → CI/CD pipeline overhaul (Jenkins, CircleCI, JFrog)
+30% lower database load     → Redis distributed caching with TTL & invalidation
+25% faster query execution  → Cursor & offset-based pagination for data-intensive APIs
+25% faster batch jobs       → Spring Batch workflows for large-scale data reconciliation
 ```
+
+Also introduced event-driven architecture with **Apache Kafka** to cut synchronous dependencies between services.
+
+<!-- Note: dropped the earlier "20% higher throughput (Kafka)" and "20% faster
+issue detection (observability stack)" lines — they don't trace to anything in
+the actual LinkedIn experience bullets (no Prometheus/Grafana/OpenTelemetry
+mention there at all), so they were likely left over from an earlier,
+inaccurate draft. Only add a stat back if you can point to where it came from. -->
 
 ---
 
@@ -61,13 +67,21 @@ I build secure, high-throughput backend systems and the cloud infrastructure tha
 - Microsoft Azure Fundamentals (AZ-900)
 - Spring Boot & Microservices Certification
 
+<!-- Note: these don't currently appear on your LinkedIn PDF export. If
+they're real, worth adding them to LinkedIn too so this page and your profile
+match — and consider linking each to its Credly/verification page here. -->
+
 ---
 
 ### 📬 Get in touch
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/snehith-bejawada-1a69973ab)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/snehithbejawada-1a69973ab)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://snehithbejawada.dev)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:snehithbejawada@gmail.com)
+
+<!-- Note: I couldn't find snehithbejawada.dev live anywhere when checking —
+confirm it's actually deployed before this goes live, or the Portfolio badge
+will be a dead link. -->
 
 ---
 
